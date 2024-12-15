@@ -78,5 +78,11 @@ function onCreate()
 * `exitGame(Bool)` - If `Bool` false, returns to game selection. Otherwise, actually exits the game.
 * `reziseApp(w, h)` - Resizes the game window. `w` and `h` should both be **integers**!
 
-### Custom Classes and Sub Classes
-Still in work, not done yet
+### Custom Classes and Sub Classes (v1.3 and adove only)
+To code them, create a `classes` folder in the `mods/<your game>/data/` folder and create a file whatever name you want but with the `.hxs` at last
+
+To make them work, put a code `FlxG.switchState(new ScriptedClass("<name file that on the classes folder>", ["/*have any args if needed*/"]));`
+
+Same as Sub-Class
+
+To return back to the default place, put a code `FlxG.switchState(new PlayState());`
